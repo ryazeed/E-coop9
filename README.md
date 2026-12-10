@@ -2,7 +2,7 @@
 
 **MIS 451 Capstone · Jubail Industrial College · Team E-COOP**
 
-A complete web system for managing cooperative training (COOP): students apply to opportunities, companies accept trainees and generate a daily 6-digit attendance code, academic supervisors approve attendance and review final reports, and the COOP office (admin) approves companies and opportunities, manages users and reads the audit log.
+A complete website system for managing cooperative training (COOP): students apply to opportunities, companies accept trainees and generate a daily 6-digit attendance code, academic supervisors approve attendance and review final reports, and the COOP office (admin) approves companies and opportunities, manages users and reads the audit log.
 
 | Layer | Technology |
 |---|---|
