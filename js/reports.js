@@ -3,6 +3,7 @@
    Draws the report table and exports it to CSV (Excel) or prints it as PDF.
    ===================================================================== */
 
+
 function attCounts(sid) {
   var c = { days: 0, approved: 0, pending: 0, rejected: 0 };
   S.attendance.filter(function (a) { return a.student === sid; }).forEach(function (a) {
