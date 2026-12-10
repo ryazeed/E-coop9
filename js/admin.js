@@ -3,6 +3,7 @@
    analytics.html, approvals.html, users.html, assign.html, audit.html, reports.html
    ===================================================================== */
 
+
 /* ---------- Analytics ---------- */
 function renderAnalytics() {
   var active = S.students.filter(function (x) { return find(S.users, x.user).status === 'Active'; });
